@@ -1,0 +1,82 @@
+/* General page styling */
+.academics {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.academics-hero {
+  position: relative;
+  height: 250px;
+  background: url("../assets/classroom.jpeg") center/cover no-repeat; /* replace with your own */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.academics-hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.academics-hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.academics-hero p {
+  font-size: 1.1rem;
+}
+
+/* Resources Section */
+.resources {
+  margin: 50px auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.resources h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #0d47a1;
+}
+
+.resources ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.resources li {
+  display: flex;
+  justify-content: center;
+}
+
+/* Button-style Links */
+.link-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 14px 20px;
+  text-align: center;
+  background: #1565c0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.link-btn:hover {
+  background: #0d47a1;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}

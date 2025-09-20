@@ -1,0 +1,67 @@
+/* src/pages/DashboardHome.css */
+
+.dashboard-home {
+  padding: 1.5rem;
+  text-align: center;
+  background: #d8b1b1;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-home h1 {
+  font-size: 1.5rem; /* good for phones */
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.dashboard-home p {
+  font-size: 1rem;
+  color: #555;
+  max-width: 90%;
+  line-height: 1.5;
+}
+
+/* ✅ Optional: Quick action cards for mobile */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.dashboard-card {
+  padding: 1rem;
+  border-radius: 10px;
+  background: #f5f7fa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #34495e;
+}
+
+/* 📱 Larger phones and tablets */
+@media (min-width: 600px) {
+  .dashboard-home h1 {
+    font-size: 2rem;
+  }
+
+  .dashboard-home p {
+    font-size: 1.1rem;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 💻 Tablets */
+@media (min-width: 900px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

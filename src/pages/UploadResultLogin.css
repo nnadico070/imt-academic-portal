@@ -1,0 +1,132 @@
+/* Container */
+.upload-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f3f6fc;
+}
+
+.upload-login-form {
+  width: 100%;
+  max-width: 400px;
+  padding: 5%;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 5%;
+}
+
+.upload-login-container h2 {
+  text-align: center;
+  margin-bottom: 5%;
+  color: #1e3a8a;
+}
+
+.upload-login-form input {
+  width: 100%;
+  padding: 3%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* ✅ Password field wrapper */
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 2%;
+}
+
+.password-field input {
+  flex: 1;
+}
+
+.toggle-btn {
+  padding: 2% 4%;
+  font-size: 0.9rem;
+  border: none;
+  background: #1e3a8a;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  width: auto;
+}
+
+/* Error message */
+.upload-login-error {
+  color: #dc2626;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Login button */
+.upload-login-btn {
+  background: #1e3a8a;
+  color: #fff;
+  padding: 3%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.upload-login-btn:hover {
+  background: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .upload-login-form {
+    padding: 4%;
+  }
+
+  .upload-login-form input {
+    font-size: 0.9rem;
+    padding: 2.5%;
+  }
+
+  .toggle-btn {
+    font-size: 0.8rem;
+    padding: 12px;
+    width: auto;
+
+  }
+
+  .upload-login-btn {
+    font-size: 0.9rem;
+    padding: 2.5%;
+  }
+}
+
+/* ✅ Extra small screens (icons only for toggle) */
+@media (max-width: 400px) {
+  .toggle-btn {
+    width: 12%;
+    height: 100%;
+    font-size: 1.2rem;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Replace text with only emoji 👁️ / 🙈 */
+  .toggle-btn::after {
+    content: attr(data-icon);
+  }
+
+  /* Hide the original text */
+  .toggle-btn {
+    font-size: 0;
+  }
+
+  .toggle-btn::after {
+    font-size: 1.4rem;
+  }
+}

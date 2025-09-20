@@ -1,0 +1,142 @@
+.register-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.register-page h2 {
+  text-align: center;
+  color: #004080;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-form input,
+.register-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border 0.2s;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border-color: #004080;
+  outline: none;
+}
+
+.register-form button {
+  padding: 14px;
+  background: #004080;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-form button:hover {
+  background: #002d5a;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .register-page {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .register-page h2 {
+    font-size: 1.5rem;
+  }
+
+  .register-form input,
+  .register-form select {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .register-form button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-page {
+    margin: 15px;
+    padding: 12px;
+  }
+
+  .register-page h2 {
+    font-size: 1.2rem;
+  }
+
+  .register-form input,
+  .register-form select {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .register-form button {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+.reg-number-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.reg-number-group input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.reg-year {
+  width: 35%;
+  text-align: center;
+}
+
+.reg-prefix {
+  width: 30%;
+  background: #f0f0f0;
+  text-align: center;
+}
+
+.reg-suffix {
+  width: 35%;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .reg-number-group {
+    flex-direction: column;
+  }
+
+  .reg-number-group input {
+    width: 100%;
+  }
+}

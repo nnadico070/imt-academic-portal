@@ -1,0 +1,221 @@
+/* 🌐 General Container */
+.upload-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.upload-container h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+/* 🔽 Dropdowns & Inputs */
+.upload-container select,
+.upload-container input,
+.upload-container button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* 🔎 Search Input */
+.search-input {
+  border: 1px solid #bbb;
+  padding: 10px;
+}
+
+.search-results {
+  margin-top: 8px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.search-item {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.search-item:hover {
+  background: #f3f4f6;
+}
+
+.no-result {
+  padding: 10px;
+  color: #dc2626;
+  text-align: center;
+}
+
+/* 📋 Upload Form */
+.upload-form {
+  margin-top: 15px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.upload-form input[readonly] {
+  background: #f3f4f6;
+  font-weight: bold;
+  cursor: not-allowed;
+}
+
+/* 📊 Upload Table */
+.upload-table,
+.preview-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.upload-table th,
+.upload-table td,
+.preview-table th,
+.preview-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.upload-table th,
+.preview-table th {
+  background: #1e3a8a;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ❌ Row Delete Button */
+.row-del-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.row-del-btn:hover {
+  background: #dc2626;
+  transform: scale(1.1);
+}
+
+/* ✅ Buttons */
+.add-btn,
+.preview-btn,
+.submit-btn {
+  display: inline-block;
+  width: auto;
+  margin: 8px 4px 0 0;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+}
+
+.add-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.add-btn:hover {
+  background: #1e40af;
+}
+
+.preview-btn {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.preview-btn:hover {
+  background: #d97706;
+}
+
+.submit-btn {
+  background: #059669;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background: #047857;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .upload-container {
+    padding: 12px;
+  }
+
+  .upload-container h2 {
+    font-size: 1.3rem;
+  }
+
+  .upload-form {
+    padding: 12px;
+  }
+
+  .upload-table th,
+  .upload-table td,
+  .preview-table th,
+  .preview-table td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+
+  .add-btn,
+  .preview-btn,
+  .submit-btn {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .upload-container h2 {
+    font-size: 1.1rem;
+  }
+
+  .upload-table,
+  .preview-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .upload-table th,
+  .upload-table td,
+  .preview-table th,
+  .preview-table td {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+
+  .row-del-btn {
+    padding: 4px 6px;
+    font-size: 0.75rem;
+  }
+
+  .add-btn,
+  .preview-btn,
+  .submit-btn {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}

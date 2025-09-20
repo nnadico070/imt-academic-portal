@@ -1,0 +1,105 @@
+/* Hero Section */
+.pq-hero {
+  /*background: url("/hero-bg.jpg") center/cover no-repeat;*/
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+  background-color: lightblue;
+}
+.pq-hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Form Section */
+.pq-form {
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: lightgray;
+}
+.form-group {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+}
+label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+select {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+/* Past Question Display */
+.pq-display {
+  margin: 10px auto;
+}
+
+.pq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.pq-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.pq-card:hover {
+  transform: translateY(-5px);
+}
+.pq-card img,
+.pq-card embed {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.pq-label {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.download-btn {
+  display: inline-block;
+  margin: 10px 0 15px;
+  padding: 8px 12px;
+  background: #0077cc;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+.download-btn:hover {
+  background: #005fa3;
+}
+
+/* Info Message */
+.info {
+  text-align: center;
+  font-size: 16px;
+  color: #cc0000;
+  margin: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pq-hero {
+    padding: 40px 15px;
+  }
+  .pq-form {
+    flex-direction: column;
+  }
+}

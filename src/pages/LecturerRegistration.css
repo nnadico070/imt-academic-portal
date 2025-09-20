@@ -1,0 +1,73 @@
+.lecturer-registration {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9f9fb;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.lecturer-registration h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.lecturer-registration form {
+  display: flex;
+  flex-direction: column;
+}
+
+.lecturer-registration label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.lecturer-registration input,
+.lecturer-registration select {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.lecturer-registration button {
+  padding: 12px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.lecturer-registration button:hover {
+  background: #2563eb;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.success {
+  color: green;
+  margin-bottom: 10px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .lecturer-registration {
+    padding: 15px;
+    margin: 20px;
+  }
+
+  .lecturer-registration input,
+  .lecturer-registration select,
+  .lecturer-registration button {
+    font-size: 0.95rem;
+  }
+}
